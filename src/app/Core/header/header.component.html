@@ -1,0 +1,165 @@
+<!-- ========== KAN SHAFI (HEADER) ========== -->
+@if(!isFooterHidden()){
+  <header id="header" class="header bg-white navbar navbar-expand-lg navbar-end navbar-sticky-lg-top navbar-light">
+    <div class="container-fluid">
+      <nav class="js-mega-menu navbar-nav-wrap">
+        <!-- Tambarin Asali -->
+        <a class="navbar-brand" routerLink="/" aria-label="Tibet">
+          <img style="height: 3.5rem" src="jawahir.svg" alt="Tambari">
+        </a>
+        <!-- Ƙarshen Tambarin Asali -->
+
+        <!-- Maballin Buɗewa -->
+        <button class="navbar-toggler" (click)="open(content)">
+          <img src="logo/menu-svgrepo-com.svg" style="width: 30px">
+        </button>
+        <!-- Ƙarshen Maballin Buɗewa -->
+
+        <ng-template #content let-offcanvas>
+          <div class="offcanvas-header">
+            <h4 class="offcanvas-title" id="offcanvas-basic-title">
+              <a class="navbar-brand" routerLink="/" aria-label="Tibet">
+                <img src="/jawahir.svg" style="height:3rem" alt="Tambari">
+              </a>
+            </h4>
+            <button type="button" class="btn-close" aria-label="Rufe" (click)="offcanvas.dismiss('Cross click')"></button>
+          </div>
+
+          <div class="offcanvas-body">
+            <ul class="navbar-nav">
+
+              <li class="hs-has-sub-menu nav-item">
+                <a routerLink="our-team" role="button" class="hs-mega-menu-invoker nav-link" routerLink="/home">
+                  Gida
+                </a>
+              </li>
+
+              <li class="hs-has-sub-menu nav-item" ngbDropdown #dropLearning="ngbDropdown">
+                <button class="hs-mega-menu-invoker nav-link dropdown-toggle" ngbDropdownAnchor
+                        (focus)="dropLearning.open()" role="button">BAF
+                </button>
+                <!-- Babban Menu -->
+                <div class="hs-sub-menu dropdown-menu" ngbDropdownMenu aria-labelledby="companyMegaMenu"
+                     style="min-width: 14rem;">
+                  <a class="dropdown-item" routerLink="/news" ngbDropdownItem>Labarai</a>
+                  <a class="dropdown-item" routerLink="/about-us" ngbDropdownItem>Game da Mu</a>
+                  <a class="dropdown-item" routerLink="/members" ngbDropdownItem>Mambobi</a>
+                  <a class="dropdown-item" routerLink="/gallery" ngbDropdownItem>Hotuna</a>
+                  <a class="dropdown-item" routerLink="/faq" ngbDropdownItem>Tambayoyi</a>
+                  <a class="dropdown-item" routerLink="/privacy" ngbDropdownItem>Sirri</a>
+                </div>
+                <!-- Ƙarshen Babban Menu -->
+              </li>
+
+              <li class="hs-has-sub-menu nav-item">
+                <a role="button" class="hs-mega-menu-invoker nav-link" routerLink="/gallery">
+                  Hotuna
+                </a>
+              </li>
+
+              <li class="hs-has-sub-menu nav-item">
+                <a role="button" class="hs-mega-menu-invoker nav-link" routerLink="/Programs">
+                  Darussa
+                </a>
+              </li>
+
+              <li class="hs-has-sub-menu nav-item">
+                <a role="button" class="hs-mega-menu-invoker nav-link" routerLink="/contact-us">
+                  Tuntube Mu
+                </a>
+              </li>
+
+            </ul>
+          </div>
+        </ng-template>
+
+        <!-- Faɗaɗa -->
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav">
+            <li class="hs-has-sub-menu nav-item">
+              <a routerLink="our-team" role="button" class="hs-mega-menu-invoker nav-link" routerLink="/home">
+                Gida
+              </a>
+            </li>
+
+            <li class="hs-has-sub-menu nav-item" ngbDropdown #dropLearning="ngbDropdown">
+              <button id="blogMegaMenu" class="hs-mega-menu-invoker nav-link dropdown-toggle" ngbDropdownAnchor
+                      (focus)="dropLearning.open()" role="button">BAF
+              </button>
+
+              <!-- Babban Menu -->
+              <div class="hs-mega-menu dropdown-menu w-100 ms-n10" ngbDropdownMenu aria-labelledby="landingsMegaMenu"
+                   style="min-width: 40rem;">
+                <div class="row">
+                  <div class="col-lg-6 d-none d-lg-block" style="min-height: 20rem">
+                    <!-- Hoton Banner -->
+                    <div class="navbar-dropdown-menu-banner"
+                         style="background-image: url('/assets/svg/components/shape-3.svg');">
+                      <div class="navbar-dropdown-menu-banner-content d-flex justify-content-center align-items-center">
+                        <div class="mb-4">
+                          <span class="h4 d-block">Baba Azimi Foundation</span>
+                          <img src="./logo/logo.svg" alt="SVG"
+                               class="avatar avatar-xxl avatar-4x3 mx-auto mb-4 d-none d-md-block">
+                        </div>
+                      </div>
+                    </div>
+                    <!-- Ƙarshen Hoton Banner -->
+                  </div>
+
+                  <div class="col-lg-4">
+                    <div class="navbar-dropdown-menu-inner">
+                      <div class="row">
+                        <div class="col-sm mb-3 mb-sm-0">
+                          <span class="dropdown-header text-center"></span>
+
+                          <a class="dropdown-item" routerLink="/about-us" ngbDropdownItem>Game da Mu</a>
+                          <a class="dropdown-item" routerLink="/members" ngbDropdownItem>Mambobi</a>
+                          <a class="dropdown-item" routerLink="/Gallery" ngbDropdownItem>Hotuna</a>
+                          <a class="dropdown-item" routerLink="/news" ngbDropdownItem>Labaranmu</a>
+                          <a class="dropdown-item" routerLink="/faq" ngbDropdownItem>Tambayoyi</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Ƙarshen Babban Menu -->
+            </li>
+
+            <li class="hs-has-sub-menu nav-item">
+              <a role="button" class="hs-mega-menu-invoker nav-link" routerLink="Gallery">
+                Hotuna
+              </a>
+            </li>
+
+            <li class="hs-has-sub-menu nav-item">
+              <a role="button" class="hs-mega-menu-invoker nav-link" routerLink="/Programs">
+                Darussa
+              </a>
+            </li>
+
+            <li class="hs-has-sub-menu nav-item">
+              <a role="button" class="hs-mega-menu-invoker nav-link" routerLink="feature_Plans">
+                Shirye-shiryen Musamman
+              </a>
+            </li>
+
+          </ul>
+
+          <ul class="navbar-nav"></ul>
+
+          <!-- Ƙarshen Sashen Karshe -->
+          <div class="u-header-center-aligned-nav__col u-header-center-aligned-nav__col-last-item">
+            <a class="btn btn-sm btn-primary transition-3d-hover"
+               routerLink="/contact-us">
+              Tuntube Mu
+            </a>
+          </div>
+          <!-- Ƙarshen Ƙarshe -->
+        </div>
+        <!-- Ƙarshen Faɗaɗa -->
+      </nav>
+    </div>
+  </header>
+}
+<!-- ========== ƘARSHEN KAN SHAFI ========== -->

@@ -1,0 +1,150 @@
+<footer class="bg-dark">
+  <div class="container pb-1 pb-lg-5">
+    <div class="row content-space-t-2">
+      <div class="col-lg-3 mb-7 mb-lg-0">
+        <!-- Logo -->
+        <div class="mb-5">
+          <a class="navbar-brand" href="./index.html" aria-label="Space">
+            <img class=" o" src="jawahir.svg" alt="Fuskar Tambari" style="width: 250px">
+          </a>
+        </div>
+        <!-- End Logo -->
+
+        <!-- List -->
+        <ul class="list-unstyled list-py-1">
+          <li><a class="link-sm link-light" href="https://www.google.com/maps/place/Jawahirul+Ahbab+litahfizul+Quran/@11.9671889,8.5328005,1103m/data=!3m1!1e3!4m6!3m5!1s0x11ae81b657f74de1:0x893fa1af7a6664b9!8m2!3d11.9673717!4d8.5357167!16s%2Fg%2F1pycnv22d?entry=ttu&g_ep=EgoyMDI1MTAyNy4wIKXMDSoASAFQAw%3D%3D">
+            <i class="bi-geo-alt-fill me-1"></i> Layin AG Master, Hausawa Sabon Titi, Hausawa, Kano 700101, Kano</a>
+          </li>
+          <li><a class="link-sm link-light" href="tel:1-062-109-9222"><i class="bi-telephone-inbound-fill me-1"></i> +1 (062) 109-9222</a></li>
+        </ul>
+        <!-- End List -->
+
+      </div>
+      <!-- End Col -->
+
+      <div class="col-sm mb-7 mb-sm-0">
+        <h5 class="text-white mb-3">Kamfani</h5>
+
+        <!-- List -->
+        <ul style="list-style-type: none;">
+          <li class="listing"><a class="links" routerLink="/home">Gida</a></li>
+          <li class="listing"><a class="links" routerLink="/about-us">Game da Mu</a></li>
+          <li class="listing"><a class="links" routerLink="/members">Mambobi</a></li>
+          <li class="listing"><a class="links" routerLink="/contactUs">Tuntube Mu</a></li>
+          <li class="listing"><a class="links" routerLink="/news">Labarai</a></li>
+        </ul>
+        <!-- End List -->
+      </div>
+      <!-- End Col -->
+
+      <div class="col-sm mb-7 mb-sm-0">
+        <h5 class="text-white mb-3">Darussa</h5>
+
+        <!-- List -->
+        <ul style="list-style-type: none;">
+          <li class="listing" *ngFor="let course of allPrograms; trackBy: trackByCourseName">
+            <a class="links" [routerLink]="['/programs', course.id]">{{ course.name }}</a>
+          </li>
+        </ul>
+        <!-- End List -->
+      </div>
+      <!-- End Col -->
+
+      <div class="col-sm">
+        <h5 class="text-white mb-3">Albarkatun Ilimi</h5>
+
+        <!-- List -->
+        <ul class="list-unstyled list-py-1 mb-5">
+          <li><a class="link-sm link-light" routerLink="/contact-us"><i class="bi-question-circle-fill me-1"></i> Tuntube Mu</a></li>
+          <li><a class="link-sm link-light" routerLink="/feature_Plans"><i class="bi-person-circle me-1"></i> Shirye-shiryen Gaba</a></li>
+          <li><a class="link-sm link-light" routerLink="/faq"><i class="bi-person-circle me-1"></i> Tambayoyi Masu Yawan Gaske</a></li>
+        </ul>
+        <!-- End List -->
+      </div>
+      <!-- End Col -->
+    </div>
+    <!-- End Row -->
+
+    <div class="border-top border-white-10 my-7"></div>
+
+    <div class="row mb-7">
+      <div class="col-sm mb-3 mb-sm-0">
+        <!-- Socials -->
+        <ul class="list-inline list-separator list-separator-light mb-0">
+          <li class="list-inline-item">
+            <a class="link-sm link-light"  >Sirri &amp; Manufar Amfani</a>
+          </li>
+          <li class="list-inline-item">
+            <a class="link-sm link-light"  >Ka’idoji</a>
+          </li>
+          <li class="list-inline-item">
+            <a class="link-sm link-light"  >Taswirar Shafi</a>
+          </li>
+        </ul>
+        <!-- End Socials -->
+      </div>
+
+      <div class="col-sm-auto">
+        <!-- Socials -->
+        <ul class="list-inline mb-0">
+          <li class="list-inline-item">
+            <a class="btn btn-soft-light btn-xs btn-icon" href="#">
+              <i class="bi-facebook"></i>
+            </a>
+          </li>
+
+          <li class="list-inline-item">
+            <a class="btn btn-soft-light btn-xs btn-icon" href="#">
+              <i class="bi-google"></i>
+            </a>
+          </li>
+
+          <li class="list-inline-item">
+            <a class="btn btn-soft-light btn-xs btn-icon" href="#">
+              <i class="bi-twitter"></i>
+            </a>
+          </li>
+
+          <li class="list-inline-item">
+            <a class="btn btn-soft-light btn-xs btn-icon" href="#">
+              <i class="bi-github"></i>
+            </a>
+          </li>
+
+          <li class="list-inline-item">
+            <!-- Button Group -->
+            <div class="btn-group">
+              <button type="button" class="btn btn-soft-light btn-xs dropdown-toggle" id="footerSelectLanguage" data-bs-toggle="dropdown" aria-expanded="false" data-bs-dropdown-animation="">
+                  <span class="d-flex align-items-center">
+                    <img class="avatar avatar-xss avatar-circle me-2" src="./assets/vendor/flag-icon-css/flags/1x1/ng.svg" alt="Image description" width="16">
+                    <span>Hausa (NG)</span>
+                  </span>
+              </button>
+
+              <div class="dropdown-menu" aria-labelledby="footerSelectLanguage">
+                <a class="dropdown-item d-flex align-items-center active" href="#">
+                  <img class="avatar avatar-xss avatar-circle me-2" src="./assets/vendor/flag-icon-css/flags/1x1/ng.svg" alt="Image description" width="16">
+                  <span>Hausa (NG)</span>
+                </a>
+                <a class="dropdown-item d-flex align-items-center" href="#">
+                  <img class="avatar avatar-xss avatar-circle me-2" src="./assets/vendor/flag-icon-css/flags/1x1/us.svg" alt="Image description" width="16">
+                  <span>English (US)</span>
+                </a>
+              </div>
+            </div>
+            <!-- End Button Group -->
+          </li>
+        </ul>
+        <!-- End Socials -->
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="w-md-85 text-lg-center mx-lg-auto">
+      <p class="text-white-50 small">© Jawahirul Ahbab litahfizul Quran. 2025 . Duk haƙƙi na musamman.</p>
+      <p class="text-white-50 small">Lokacin da ka ziyarci ko ka yi hulɗa da shafukanmu, ayyuka ko kayan aiki, mu ko masu ba mu izini na iya amfani da kukis don adana bayanai domin samar maka da ƙwarewa mafi kyau, sauri, da aminci, tare da tallatawa.</p>
+    </div>
+    <!-- End Copyright -->
+  </div>
+</footer>
+

@@ -1,0 +1,73 @@
+<!-- Card -->
+<div class="card">
+  <div class="card-header">
+    <h5 class="card-header-title">Your team</h5>
+  </div>
+
+  <!-- Table -->
+  <div class="table-responsive">
+    <table class="table table-borderless table-thead-bordered table-nowrap table-align-middle card-table">
+      <thead class="thead-light">
+      <tr>
+        <th>Name</th>
+        <th>Status</th>
+        <th>Access</th>
+        <th style="width: 5%;"></th>
+      </tr>
+      </thead>
+
+      <tbody>
+      <tr>
+        <td>
+          <div class="d-flex align-items-center">
+            <div class="flex-shrink-0">
+              <img class="avatar avatar-sm avatar-circle" src="../assets/img/160x160/img8.jpg" alt="Image Description">
+            </div>
+
+            <div class="flex-grow-1 ms-3">
+              <a class="d-inline-block link-dark" href="#">
+                <h6 class="text-hover-primary mb-0">Amanda Harvey <img class="avatar avatar-xss ms-1" src="../assets/svg/illustrations/top-vendor.svg" alt="Image Description" data-bs-toggle="tooltip" data-bs-placement="top" title="Verified user"></h6>
+              </a>
+              <small class="d-block">amandaxample.com</small>
+            </div>
+          </div>
+        </td>
+        <td>
+          <!-- Select -->
+          <select class="js-select form-select form-select-sm">
+            <option value="memberStatusLabelActive1" selected data-option-template='<span class="d-flex align-items-center"><span class="legend-indicator bg-success me-2"></span> Active</span>'>Active</option>
+            <option value="memberStatusLabelInactive1" data-option-template='<span class="d-flex align-items-center"><span class="legend-indicator bg-danger me-2"></span> Inactive</span>'>Inactive</option>
+          </select>
+          <!-- End Select -->
+        </td>
+        <td>
+          <!-- Select -->
+          <select class="js-select form-select form-select-sm">
+            <option value="memberStatusLabelAdmin1" selected>Admin</option>
+            <option value="memberStatusLabelCanEdit1">Can edit</option>
+            <option value="memberStatusLabelCanView1">Can view</option>
+          </select>
+          <!-- End Select -->
+        </td>
+        <td>
+          <a class="text-body" href="javascript:;" data-bs-toggle="tooltip" data-bs-placement="top" title="Locked">
+            <i class="bi-lock-fill"></i>
+          </a>
+        </td>
+      </tr>
+
+      </tbody>
+    </table>
+  </div>
+  <!-- End Table -->
+
+  <!-- Footer -->
+  <div class="card-footer border-top">
+    <div class="d-flex justify-content-end gap-3">
+      <a class="btn btn-white" href="javascript:;">Cancel</a>
+      <a class="btn btn-primary" href="javascript:;">Save changes</a>
+    </div>
+  </div>
+  <!-- End Footer -->
+</div>
+<!-- End Card -->

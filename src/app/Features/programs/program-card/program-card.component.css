@@ -1,0 +1,5 @@
+.custom-img {
+  height: 300px; /* Set a fixed height */
+  object-fit: cover; /* Ensures the image fills the area and crops any excess */
+  width: 100%; /* Ensures the image takes the full width */
+}

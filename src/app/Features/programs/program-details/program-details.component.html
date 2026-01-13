@@ -1,0 +1,103 @@
+
+
+<main id="content1" role="main">
+  <!-- Hero -->
+  <div class="overflow-hidden">
+    <div class="container content-space-t-4 content-space-b-3">
+      <div class="row justify-content-lg-between align-items-md-center">
+        <div class="col-md-6 col-lg-5 mb-7 mb-md-0">
+          <!-- Heading -->
+          <div class="mb-5">
+
+            <h1 class="display-6 mb-3">{{course?.name}}</h1>
+            <p class="lead">{{course?.description | truncateText: 100}}</p>
+          </div>
+          <!-- End Title & Description -->
+
+          <div class="d-grid d-sm-flex gap-3">
+            <a class="btn btn-primary btn-transition" routerLink="/faq">Tambayoyi</a>
+            <a class="btn btn-link" routerLink="/about-us">GAME DA Makarantar<i class="bi-chevron-right small ms-1"></i></a>
+          </div>
+        </div>
+        <!-- End Col -->
+
+        <div class="col-md-6">
+          <div class="position-relative">
+            <img class="img-fluid rounded-2" [src]="course?.imageUrl" alt="Image Description">
+            <div class="position-absolute top-0 end-0 w-100 h-100 bg-soft-primary rounded-2 zi-n1 mt-5 me-n5"></div>
+          </div>
+        </div>
+        <!-- End Col -->
+      </div>
+      <!-- End Row -->
+    </div>
+  </div>
+  <!-- End Hero -->
+  <div class="position-relative">
+
+    <div class="gradient-y-overlay-lg-white bg-img-start "
+         [ngStyle]="{'background-image': 'url(' + course?.imageUrl + ')'}">
+      <div class="container">
+        <div class="col-md-12">
+
+          <div class="mb-5">
+               <p class="lead" style="text-align: justify">{{ course?.description }}</p>
+
+
+          </div>
+
+
+        </div>
+
+
+      </div>
+    </div>
+    <!-- End Hero -->
+
+
+  </div>
+
+  <!-- Content -->
+
+
+
+  <div class="container">
+    <hr class="my-6">
+    <div class="row mb-5 mb-sm-5">
+
+      <div class="col-  mb-3 mb-md-5">
+        <!-- Card -->
+        <a class="card shadow-none card-transition h-100 aos-init aos-animate" data-aos="fade-up" data-aos-delay="150">
+
+
+          <div class="card-body">
+            <h3 class="card-title text-inherit d-flex align-items-center">
+              Manufofi
+            </h3>
+            <ul class="list-checked list-checked-primary">
+              <li class="list-checked-item lead" *ngFor="let step of course?.objectives">
+                {{ step }}
+              </li>
+            </ul>
+          </div>
+
+
+        </a>
+        <!-- End Card -->
+      </div>
+
+
+    </div>
+    <!-- End Row -->
+
+
+  </div>
+
+
+
+
+</main>
+
+
+
+

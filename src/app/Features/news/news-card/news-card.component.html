@@ -1,0 +1,46 @@
+<div class="card h-100">
+  <div class="shape-container">
+    <img class="card-img-top" [src]="newsArticle().image" alt="Image Description">
+
+    <!-- Shape -->
+    <div class="shape shape-bottom zi-1" style="margin-bottom: -.25rem">
+      <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 1920 100.1">
+        <path fill="#fff" d="M0,0c0,0,934.4,93.4,1920,0v100.1H0L0,0z"></path>
+      </svg>
+    </div>
+    <!-- End Shape -->
+  </div>
+
+  <!-- Card Body -->
+  <div class="card-body">
+    <h3 class="card-title">
+      <a class="text-dark" [routerLink]="['/news-details', newsArticle().id]">{{ newsArticle().title  |truncateText:70 }}</a>
+    </h3>
+
+    <p class="card-text">{{ newsArticle().description  |truncateText:170 }}</p>
+  </div>
+  <!-- End Card Body -->
+
+  <!-- Card Footer -->
+  <div class="card-footer">
+    <div class="d-flex align-items-center">
+
+
+      <div class="flex-grow-1">
+        <div class="d-flex justify-content-end">
+          <p class="card-text">{{ newsArticle().date}}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- End Card Footer -->
+</div>
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,75 @@
+<div class="position-relative gradient-x-two-sm-primary rounded-2  content-space-t-1 content-space-t-md-2 content-space-b-md-2 mx-md-10">
+  <div class="container position-relative  content-space-t-lg-3 content-space-b-1">
+    <div class="row position-relative zi-2">
+      <div class="col-lg-8">
+        <!-- Heading -->
+        <div class="w-lg-75  text-lg-start mb-5 mb-lg-7">
+
+          <h1 class="mb-3">
+            Nemo mafi <br>
+            <span class="text-primary text-highlight-warning">
+    <span class="js-typedjs"></span>
+  </span>
+          </h1>
+
+        </div>
+        <!-- End Heading -->
+
+        <div class="card card-sm aos-init aos-animate" data-aos="fade-up">
+          <div class="card-body">
+            <div class="row align-items-sm-center">
+              <div class="col">
+                <h4 class="card-title">Muna aiki tukuru tare da ma’aikata masu ƙwazo da jajircewa.</h4>
+              </div>
+              <!-- End Col -->
+
+
+
+
+              <div class="col-12 col-sm-4 col-xl-3 mt-3 mt-sm-0">
+                <div class="d-grid">
+                  <a class="btn btn-outline-primary" routerlink="/about-us">Explore</a>
+                </div>
+              </div>
+              <!-- End Col -->
+            </div>
+            <!-- End Row -->
+          </div>
+        </div>
+
+
+      </div>
+      <!-- End Col -->
+    </div>
+    <!-- End Row -->
+
+    <div class="  col-lg-6 position-lg-absolute top-0 end-0 text-center">
+      <img style=" width: 80%;  object-fit: cover;min-height:450px; max-height:600px;" class="img-fluid rounded-3" src="img_1.png" alt="Image Description">
+
+
+
+      <!-- End SVG Shape -->
+
+        </div>
+  </div>
+</div>
+
+
+
+  <div class="container content-space-t-lg-4">
+    <div class="overflow-hidden ">
+      <div class="w-lg-75 text-center mx-lg-auto mb-5">
+        <h2 class="mb-4 mt-4">Duba sababbin shirye-shiryenmu masu shahara da farin jini</h2>
+        <h3 class="mb-4 mt-4">تعرّف على برامجنا الجديدة والأكثر شهرة</h3>
+
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-md-4" *ngFor="let course of coursesList; trackBy: trackByCourseName">
+        <app-program-card (click)="selectCourse(course)" [course]="course"></app-program-card>
+      </div>
+    </div>
+  </div>
+
+
+

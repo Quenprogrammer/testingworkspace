@@ -1,0 +1,183 @@
+<!-- Hero -->
+<div class="position-relative bg-primary overflow-hidden">
+  <div class="container position-relative zi-2 content-space-2">
+    <div class="w-md-75 w-xl-65 text-center mx-md-auto">
+      <!-- Heading -->
+      <div class="mb-7">
+        <h1 class="display-4 text-white mb-4">{{schoolName}}</h1>
+        <p class="lead text-white mb-4">For everyone, from beginners to experts.</p>
+      </div>
+      <!-- End Title & Description -->
+
+
+    </div>
+  </div>
+
+  <!-- Background Shape -->
+  <figure class="position-absolute top-0 start-0 w-65">
+    <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 1246 1078">
+      <g opacity=".4">
+        <linearGradient id="doubleEllipseTopLeftID1" gradientUnits="userSpaceOnUse" x1="2073.5078" y1="1.7251" x2="2273.4375" y2="1135.5818" gradientTransform="matrix(-1 0 0 1 2600 0)">
+          <stop offset="0.4976" style="stop-color:gulpLighten[#377dff,30]"/>
+          <stop offset="1" style="stop-color:#377dff"/>
+        </linearGradient>
+        <polygon fill="url(#doubleEllipseTopLeftID1)" points="519.8,0.6 0,0.6 0,1078 863.4,1078   "/>
+        <linearGradient id="doubleEllipseTopLeftID2" gradientUnits="userSpaceOnUse" x1="1717.1648" y1="3.779560e-05" x2="1717.1648" y2="644.0417" gradientTransform="matrix(-1 0 0 1 2600 0)">
+          <stop offset="1.577052e-06" style="stop-color:gulpLighten[#377dff,30]"/>
+          <stop offset="1" style="stop-color:#377dff"/>
+        </linearGradient>
+        <polygon fill="url(#doubleEllipseTopLeftID2)" points="519.7,0 1039.4,0.6 1246,639.1 725.2,644   "/>
+      </g>
+    </svg>
+  </figure>
+  <!-- End Background Shape -->
+
+  <!-- Shape -->
+  <div class="shape shape-bottom zi-1" style="margin-bottom: -.125rem">
+    <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 1920 100.1">
+      <path fill="#fff" d="M0,0c0,0,934.4,93.4,1920,0v100.1H0L0,0z"></path>
+    </svg>
+  </div>
+  <!-- End Shape -->
+</div>
+
+<div class=" p-3 p-md-5 content-space-1">
+  <div class="card mb-3 mb-lg-5 shadow-none">
+    <!-- Header -->
+    <div class="card-header card-header-content-between shadow-lg">
+      <h4 class="card-header-title mb-4">Audience overview <i class="bi-patch-check-fill text-primary" data-bs-toggle="tooltip" data-bs-placement="top" aria-label="This report is based on 100% of sessions." data-bs-original-title="This report is based on 100% of sessions."></i></h4>
+
+      <div class="row ">
+        <div class="col-6 col-sm-3 mb-4 ">
+          <!-- Stats -->
+          <div class="d-lg-flex align-items-md-center">
+            <div class="flex-shrink-0">
+              <i class="bi-person fs-1 text-primary"></i>
+            </div>
+
+            <div class="flex-grow-1 ms-lg-3">
+              <span class="d-block fs-6">Users</span>
+              <div class="d-flex align-items-center">
+                <h3 class="mb-0">34,413</h3>
+                <span class="badge bg-soft-success text-success ms-2">
+                      <i class="bi-graph-up"></i> 12.5%
+                    </span>
+              </div>
+            </div>
+          </div>
+          <!-- End Stats -->
+        </div>
+
+        <div class="col-6 col-sm-3 mb-4">
+          <!-- Stats -->
+          <div class="d-lg-flex align-items-md-center">
+            <div class="flex-shrink-0">
+              <i class="bi-clock-history fs-1 text-primary"></i>
+            </div>
+
+            <div class="flex-grow-1 ms-lg-3">
+              <span class="d-block fs-6">Avg. session duration</span>
+              <div class="d--flex align-items-center">
+                <h3 class="mb-0">1m 3s</h3>
+              </div>
+            </div>
+          </div>
+          <!-- End Stats -->
+        </div>
+
+        <div class="col-6 col-sm-3 mb-4">
+          <!-- Stats -->
+          <div class="d-lg-flex align-items-md-center">
+            <div class="flex-shrink-0">
+              <i class="bi-files-alt fs-1 text-primary"></i>
+            </div>
+
+            <div class="flex-grow-1 ms-lg-3">
+              <span class="d-block fs-6">Pages/Sessions</span>
+              <div class="d--flex align-items-center">
+                <h3 class="mb-0">1.78</h3>
+              </div>
+            </div>
+          </div>
+          <!-- End Stats -->
+        </div>
+
+        <div class="col-6 col-sm-3 mb-4">
+          <!-- Stats -->
+          <div class="d-lg-flex align-items-md-center">
+            <div class="flex-shrink-0">
+              <i class="bi-pie-chart fs-1 text-primary"></i>
+            </div>
+
+            <div class="flex-grow-1 ms-lg-3">
+              <span class="d-block fs-6">Bounce rate</span>
+              <div class="d--flex align-items-center">
+                <h3 class="mb-0">62.9%</h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- End Stats -->
+        </div>
+      </div>
+    </div>
+    <!-- End Header -->
+
+    <!-- Body -->
+    <div class="card-body shadow-none">
+
+
+      <div class="p-2 p-md-4">
+        <h4>Upload Data</h4>
+        <div class="row mb-2">
+          @for(items of AddDataMenu; track items.name){
+            <div class="col-4  col-sm-6 col-md-3 col-lg-2">
+              <a class="card-link custom-hover d-flex flex-column align-items-center text-decoration-none">
+                <img loading="lazy" class="card-icon mb-2 rounded-3 avatar" style="width: 50px; height: 50px;" alt="Inbox" [src]="items.icon">
+                <h6 class="m-0 card-title-hover">{{items.name}}</h6>
+              </a>
+            </div>
+          }
+
+        </div>
+
+
+
+
+
+
+
+
+      </div>
+      <div class="p-2 p-md-4">c
+        <h4>Upload Data</h4>
+        <div class="row mb-2">
+          @for(items of viewDataMenu; track items.name){
+            <div class="col-4  col-sm-6 col-md-3 col-lg-2">
+              <a class="card-link custom-hover d-flex flex-column align-items-center text-decoration-none">
+                <img loading="lazy" class="card-icon mb-2 rounded-3 avatar" style="width: 50px; height: 50px;" alt="Inbox" [src]="items.icon">
+                <h6 class="m-0 card-title-hover">{{items.name}}</h6>
+              </a>
+            </div>
+          }
+
+        </div>
+
+
+
+
+
+
+
+
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+
+
+
+
